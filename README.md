@@ -164,7 +164,7 @@ python src/train.py
 
 Second-year B.Tech Computer Science Engineering (AI & ML)
 
-Vishwakarma Institute of Technology, Pune
+Vishwakarma Institute of Technology, Pune 
 
 ## ⭐ Support
 
